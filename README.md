@@ -95,6 +95,7 @@ The full record is in the [portfolio](https://www.dquestanalytics.com/portfolio)
 
 - Mobile HIV Counselling and Testing (HCT) Outreach: a model for a community-based approach to increasing uptake of HCT and antiretroviral therapy (ART) services in Benue State, Nigeria. *International Research Journal of Pharmacy and Medical Sciences*, 2018.
 - Unmet need for family planning in the extended postpartum period in Makurdi, Benue State. *IUSSP*.
+- A Comprehensive Study of Crowd-Sourced Phishing Submission Dynamics: Trends, Patterns, and Insights for Effective Countermeasures
 
 ## Software
 
